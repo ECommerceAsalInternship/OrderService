@@ -33,6 +33,9 @@ ScaffoldingReadMe.txt
 
 # NuGet Packages
 *.nupkg
+.nuget/
+packages/
+
 # NuGet Symbol Packages
 *.snupkg
 
@@ -55,3 +58,38 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# EF
+Migrations/
+
+# OS
+.DS_Store
+Thumbs.db
